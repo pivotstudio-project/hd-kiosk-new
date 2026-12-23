@@ -35,9 +35,9 @@ const openTucson = (): void => {
   router.push({ name: 'webview', query: { id: 'tucson', name: 'The all-new TUCSON', type: 'ev' } })
 }
 
-// The all-new AVANTE 버튼 → 아반떼 인트로 페이지로 이동
-const openAvante = (): void => {
-  router.push({ name: 'webview', query: { id: 'avante', name: 'The all-new AVANTE', type: 'ev' } })
+// The new SANTA FE 버튼 → 산타페 인트로 페이지로 이동
+const openSantafe = (): void => {
+  router.push({ name: 'webview', query: { id: 'santafe', name: 'The new SANTA FE', type: 'ev' } })
 }
 
 // 종료 처리
@@ -76,10 +76,10 @@ onBeforeMount(async () => {
           class="btn-row"
         >
           <template v-for="item in row" :key="item.id">
-            <!-- '내 차 추천받기'(explorer) 앞에 신차 강조 버튼: TUCSON → AVANTE 순 -->
+            <!-- '내 차 추천받기'(explorer) 앞에 신차 강조 버튼: SANTA FE → TUCSON 순 -->
             <template v-if="item.id === 'explorer'">
+              <button class="btn-feature" @click="openSantafe">The new SANTA FE</button>
               <button class="btn-feature" @click="openTucson">The all-new TUCSON</button>
-              <button class="btn-feature" @click="openAvante">The all-new AVANTE</button>
             </template>
 
             <button @click="openLink(item.id, item.pageName)">

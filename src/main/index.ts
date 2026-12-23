@@ -219,12 +219,12 @@ ipcMain.on('install-update', () => {
 
   const pages: PageConfig[] = [
     {
-      // The all-new AVANTE 버튼 전용 (허브 그룹 미지정 → 자동 목록엔 안 나오고 버튼으로만 진입)
-      id: 'avante',
-      label: 'The all-new AVANTE',
-      pageName: 'The all-new AVANTE',
-      url: 'https://www.hyundai.com/kr/ko/e/vehicles/the-all-new-avante/intro',
-      // 아반떼 콘텐츠(#carModelInfo) 외 비-차종 요소 숨김:
+      // The new SANTA FE 버튼 전용 (허브 그룹 미지정 → 자동 목록엔 안 나오고 버튼으로만 진입)
+      id: 'santafe',
+      label: 'The new SANTA FE',
+      pageName: 'The new SANTA FE',
+      url: 'https://www.hyundai.com/kr/ko/e/vehicles/the-new-santafe/intro',
+      // 차종 콘텐츠(#carModelInfo) 외 비-차종 요소 숨김:
       // 헤더(GNB)/유틸바/푸터/플로팅/브레드크럼 + 자동으로 뜨는 구매상담 팝업
       // + 신청/이탈로 빠지는 CTA 버튼바 2종:
       //   · 인트로 showroom CTA(구매상담신청/내차만들기/시승신청)
@@ -249,7 +249,7 @@ ipcMain.on('install-update', () => {
       label: 'The all-new TUCSON',
       pageName: 'The all-new TUCSON',
       url: 'https://www.hyundai.com/kr/ko/e/vehicles/the-all-new-tucson/intro',
-      // 아반떼와 동일한 Nuxt 템플릿 → 숨김 셀렉터 동일 재사용
+      // 산타페와 동일한 Nuxt 템플릿 → 숨김 셀렉터 동일 재사용
       removeSelectors: [
         '.header',
         '.wrap-header',
